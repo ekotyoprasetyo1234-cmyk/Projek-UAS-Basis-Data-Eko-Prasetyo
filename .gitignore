@@ -1,0 +1,6 @@
+/vendor/
+/node_modules/
+/python-cbir/.venv/
+/python-cbir/__pycache__/
+.env
+.DS_Store
